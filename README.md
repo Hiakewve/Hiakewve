@@ -26,12 +26,14 @@
 
 <br>
 
-### 💻 Main skills:
+### 💻 Main Stack:
 <p align="left">
-  <img src="https://img.shields.io/badge/C-4878ed?style=for-the-badge&logo=c&logoColor=white"/>
-  <img src="https://img.shields.io/badge/C++-4878ed?style=for-the-badge&logo=cplusplus&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Java-4878ed?style=for-the-badge&logo=openjdk&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Python-4878ed?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/C%23-4878ed?style=for-the-badge&logo=csharp&logoColor=white"/>
+  <img src="https://img.shields.io/badge/.NET-4878ed?style=for-the-badge&logo=dotnet&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SQL-4878ed?style=for-the-badge&logo=postgresql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/HTML5-4878ed?style=for-the-badge&logo=html5&logoColor=white"/>
+  <img src="https://img.shields.io/badge/CSS3-4878ed?style=for-the-badge&logo=css3&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JavaScript-4878ed?style=for-the-badge&logo=javascript&logoColor=white"/>
 </p>
 
 ### 🛠️ Tools:
@@ -46,15 +48,13 @@
   <img src="https://img.shields.io/badge/Supabase-4878ed?style=for-the-badge&logo=supabase&logoColor=white"/>
 </p>
 
-### 📚 Studying in this moment:
+### 📚 Reviewing & Deepening:
 <p align="left">
+  <img src="https://img.shields.io/badge/C-4878ed?style=for-the-badge&logo=c&logoColor=white"/>
+  <img src="https://img.shields.io/badge/C++-4878ed?style=for-the-badge&logo=cplusplus&logoColor=white"/>
   <img src="https://img.shields.io/badge/C%23-4878ed?style=for-the-badge&logo=csharp&logoColor=white"/>
   <img src="https://img.shields.io/badge/.NET-4878ed?style=for-the-badge&logo=dotnet&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQL-4878ed?style=for-the-badge&logo=postgresql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/HTML5-4878ed?style=for-the-badge&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS3-4878ed?style=for-the-badge&logo=css3&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-4878ed?style=for-the-badge&logo=javascript&logoColor=white"/>
-  <img src="https://img.shields.io/badge/TypeScript-4878ed?style=for-the-badge&logo=typescript&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Java-4878ed?style=for-the-badge&logo=openjdk&logoColor=white"/>
 </p>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=143fc8&height=120&section=footer"/>
